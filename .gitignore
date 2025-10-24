@@ -1,0 +1,6 @@
+data/
+TTS/color_embedding/
+*.pth
+*.pt
+*.ckpt
+.env
